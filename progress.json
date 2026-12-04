@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:07:41.193Z",
+  "generated_at": "2026-12-04T18:48:34.211Z",
   "items": {
     "problem:23": {
       "kind": "problem",
@@ -61,6 +61,19 @@
       "path": "math/0011-determinants-and-trace",
       "first_solved_at": "2026-12-04T18:07:39.432Z",
       "last_pushed_at": "2026-12-04T18:07:39.432Z"
+    },
+    "problem:1268": {
+      "kind": "problem",
+      "id": "1268",
+      "title": "Tensor Puzzle: Ones Vector from First Principles",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1268",
+      "path": "problems/1268-tensor-puzzle-ones-vector-from-first-principles",
+      "first_solved_at": "2026-12-04T18:48:32.495Z",
+      "last_pushed_at": "2026-12-04T18:48:32.495Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
